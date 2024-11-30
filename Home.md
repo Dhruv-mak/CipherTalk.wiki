@@ -10,3 +10,9 @@ This is in-detail guide on how to setup the project
 
 2. Setup self-managed `MongoDB` server.
    Refer to [this](https://github.com/Dhruv-mak/CipherTalk/wiki/MongoDB-Setup) page.
+
+3. Install npm packages for `frontend`. `cd` into `frontend`
+   ```bash
+   npm install
+   ```
+
